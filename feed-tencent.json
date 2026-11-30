@@ -1,8 +1,23 @@
 {
-  "generatedAt": "2026-11-29T15:36:30.701Z",
+  "generatedAt": "2026-11-30T19:17:07.239Z",
   "lookbackHours": 48,
-  "items": [],
+  "items": [
+    {
+      "source": "tencent",
+      "title": "腾讯研究院AI速递 20261201",
+      "url": "https://www.sohu.com/a/1108527919_455313",
+      "publishedAt": "2026-11-30T16:01:00.000Z",
+      "text": "OpenCloudOS推出AgentSpace系统镜像，为每个AI智能体配一个独立图形桌面，在云端后台并行运行；用户可在网页上统一查看各智能体进度，遇到验证码等情况可随时接管，还能通过微信远程派活；部分Gem…"
+    },
+    {
+      "source": "tencent",
+      "title": "腾讯研究院AI速递 20261130",
+      "url": "https://www.sohu.com/a/1108058137_455313",
+      "publishedAt": "2026-11-29T16:47:00.000Z",
+      "text": "OpenAI承认员工曾在苹果任职等少量事实，但否认全部关键指控，并称一名前苹果员工X在2025年12月至2026年6月任职期间将OpenAI硬件相关文件转发至个人邮箱和手机号，之后回到苹果；他认为递归自我改进…"
+    }
+  ],
   "stats": {
-    "tencentItems": 0
+    "tencentItems": 2
   }
 }
