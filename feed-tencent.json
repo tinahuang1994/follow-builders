@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02T02:37:05.810Z",
+  "generatedAt": "2026-12-03T07:26:50.791Z",
   "lookbackHours": 48,
   "items": [
     {
       "source": "tencent",
-      "title": "腾讯研究院AI速递 20261202",
-      "url": "https://www.sohu.com/a/1109031937_455313",
-      "publishedAt": "2026-12-01T16:01:00.000Z",
-      "text": "波兰AI化学公司Molecule.one与GoogleDeepMind把Gemini4接入Maria平台，31天内完成从方向探索、反应设计到自动化实验验证的全流程；前OpenAI核心研究员WillDePue在…"
+      "title": "腾讯研究院AI速递 20261203",
+      "url": "https://www.sohu.com/a/1109532416_455313",
+      "publishedAt": "2026-12-02T16:01:00.000Z",
+      "text": "自研芯片Trainium3推理性价比超过英伟达GB300的2倍，下一代Trainium4预计2027年下半年投产，两年内还将新增200万颗英伟达GPU；AI编程工具Qoder在阿里云大会上发布QBot，用户说…"
     }
   ],
   "stats": {
