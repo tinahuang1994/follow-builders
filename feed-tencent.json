@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03T07:26:50.791Z",
+  "generatedAt": "2026-12-04T14:53:58.063Z",
   "lookbackHours": 48,
   "items": [
     {
       "source": "tencent",
-      "title": "腾讯研究院AI速递 20261203",
-      "url": "https://www.sohu.com/a/1109532416_455313",
-      "publishedAt": "2026-12-02T16:01:00.000Z",
-      "text": "自研芯片Trainium3推理性价比超过英伟达GB300的2倍，下一代Trainium4预计2027年下半年投产，两年内还将新增200万颗英伟达GPU；AI编程工具Qoder在阿里云大会上发布QBot，用户说…"
+      "title": "腾讯研究院AI速递 20261204",
+      "url": "https://www.sohu.com/a/1110023572_455313",
+      "publishedAt": "2026-12-03T16:36:00.000Z",
+      "text": "DeepSeek首次披露已设立不少于7人的AI科技伦理委员会，成员来自管理层及安全、法务、模型等团队，负责监督执行。单张A100显卡每秒可解析4.34页，已上线官网和百度智能云，代码与权重已在GitHub等平…"
     }
   ],
   "stats": {
