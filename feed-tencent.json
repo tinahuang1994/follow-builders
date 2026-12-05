@@ -1,16 +1,8 @@
 {
-  "generatedAt": "2026-12-04T14:53:58.063Z",
+  "generatedAt": "2026-12-05T15:40:19.457Z",
   "lookbackHours": 48,
-  "items": [
-    {
-      "source": "tencent",
-      "title": "腾讯研究院AI速递 20261204",
-      "url": "https://www.sohu.com/a/1110023572_455313",
-      "publishedAt": "2026-12-03T16:36:00.000Z",
-      "text": "DeepSeek首次披露已设立不少于7人的AI科技伦理委员会，成员来自管理层及安全、法务、模型等团队，负责监督执行。单张A100显卡每秒可解析4.34页，已上线官网和百度智能云，代码与权重已在GitHub等平…"
-    }
-  ],
+  "items": [],
   "stats": {
-    "tencentItems": 1
+    "tencentItems": 0
   }
 }
