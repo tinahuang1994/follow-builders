@@ -1,8 +1,23 @@
 {
-  "generatedAt": "2026-12-06T15:42:12.555Z",
+  "generatedAt": "2026-12-07T19:38:57.315Z",
   "lookbackHours": 48,
-  "items": [],
+  "items": [
+    {
+      "source": "tencent",
+      "title": "腾讯研究院AI速递 20261208",
+      "url": "https://www.sohu.com/a/1111605074_455313",
+      "publishedAt": "2026-12-07T16:01:00.000Z",
+      "text": "特斯拉与SpaceX向美国证监会提交文件，称因估值等条款未达成一致，终止筹划近两个月的合并，特斯拉盘前一度跌约9%；阶跃星辰近日发布一批机器人相关岗位并标注急招，正研发服务通用机器人的“具身推理大脑”和高保真…"
+    },
+    {
+      "source": "tencent",
+      "title": "腾讯研究院AI速递 20261207",
+      "url": "https://www.sohu.com/a/1111156745_455313",
+      "publishedAt": "2026-12-06T16:01:00.000Z",
+      "text": "在英伟达开发板上实测，生成速度最高比官方推理引擎快近50%，系统常驻内存仅约330MB，能跑动原方案装不下的模型。谷歌DeepMind在GitHub上传42个仓库，用AI把近2.8万篇数学和计算机论文逐条译成…"
+    }
+  ],
   "stats": {
-    "tencentItems": 0
+    "tencentItems": 2
   }
 }
