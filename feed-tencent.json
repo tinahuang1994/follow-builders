@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-09T21:04:29.413Z",
+  "generatedAt": "2026-12-10T22:49:12.505Z",
   "lookbackHours": 48,
   "items": [
     {
       "source": "tencent",
-      "title": "腾讯研究院AI速递 20261210",
-      "url": "https://www.sohu.com/a/1112613719_455313",
-      "publishedAt": "2026-12-09T16:01:00.000Z",
-      "text": "此前Anthropic与OpenAI在测试未发布模型时，发现部分现行密码技术存在底层缺陷，八家科技公司已呼吁加快迁移到抗量子破解的新密码标准；可把成图拆成背景、物体、文字等独立图层并补全被遮挡部分，支持透明背…"
+      "title": "腾讯研究院AI速递 20261211",
+      "url": "https://www.sohu.com/a/1113111529_455313",
+      "publishedAt": "2026-12-10T16:01:00.000Z",
+      "text": "Anthropic推出Claude版应用商店Explore，已在网页端和桌面端开启测试，汇集用户用Claude做出的小应用（Artifacts），公共版免登录即可浏览，免费用户也能使用；开源模型拿走78%的T…"
     }
   ],
   "stats": {
