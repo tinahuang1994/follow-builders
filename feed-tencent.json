@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T02:21:43.192Z",
+  "generatedAt": "2026-12-16T17:16:40.418Z",
   "lookbackHours": 48,
   "items": [
     {
       "source": "tencent",
-      "title": "腾讯研究院AI速递 20261216",
-      "url": "https://www.sohu.com/a/1115328336_455313",
-      "publishedAt": "2026-12-15T16:01:00.000Z",
-      "text": "语音助手GeminiLive同步升级，聊天中可一次派发多个任务，挂断或锁屏后仍在后台继续执行。针对智能体训练中大量重复的对话历史，公共部分只算一次，在50万至100万token上下文的训练中单步提速1.4至2…"
+      "title": "腾讯研究院AI速递 20261217",
+      "url": "https://www.sohu.com/a/1115803170_455313",
+      "publishedAt": "2026-12-16T16:01:00.000Z",
+      "text": "谷歌发布Lyria4，已上线GeminiAPI、AIStudio和FlowMusic，单首最长5分钟，不论长短每次收费10美分，一首歌约20到40秒生成；《自然》在NeurIPS采访多位科学家，预测2027年…"
     }
   ],
   "stats": {
