@@ -1,16 +1,8 @@
 {
-  "generatedAt": "2026-12-16T17:16:40.418Z",
+  "generatedAt": "2026-12-17T13:09:46.595Z",
   "lookbackHours": 48,
-  "items": [
-    {
-      "source": "tencent",
-      "title": "腾讯研究院AI速递 20261217",
-      "url": "https://www.sohu.com/a/1115803170_455313",
-      "publishedAt": "2026-12-16T16:01:00.000Z",
-      "text": "谷歌发布Lyria4，已上线GeminiAPI、AIStudio和FlowMusic，单首最长5分钟，不论长短每次收费10美分，一首歌约20到40秒生成；《自然》在NeurIPS采访多位科学家，预测2027年…"
-    }
-  ],
+  "items": [],
   "stats": {
-    "tencentItems": 1
+    "tencentItems": 0
   }
 }
