@@ -1,8 +1,16 @@
 {
-  "generatedAt": "2026-12-17T13:09:46.595Z",
+  "generatedAt": "2026-12-18T12:50:19.336Z",
   "lookbackHours": 48,
-  "items": [],
+  "items": [
+    {
+      "source": "tencent",
+      "title": "腾讯研究院AI速递 20261218",
+      "url": "https://www.sohu.com/a/1116301007_455313",
+      "publishedAt": "2026-12-17T16:01:00.000Z",
+      "text": "受邀的五位研究人员及团队48小时内借助它报告了100多个漏洞，模型能自己提出猜想、写测试，并判断哪条线索该放弃；支持4到30秒音画同步直出，可参考图像、视频和音频素材，720p视频每秒成本低至0.08美元；同…"
+    }
+  ],
   "stats": {
-    "tencentItems": 0
+    "tencentItems": 1
   }
 }
