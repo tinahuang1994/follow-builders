@@ -1,8 +1,16 @@
 {
-  "generatedAt": "2026-12-20T12:21:46.350Z",
+  "generatedAt": "2026-12-21T15:28:22.351Z",
   "lookbackHours": 48,
-  "items": [],
+  "items": [
+    {
+      "source": "tencent",
+      "title": "腾讯研究院AI速递 20261221",
+      "url": "https://www.sohu.com/a/1117475028_455313",
+      "publishedAt": "2026-12-20T16:01:12.000Z",
+      "text": "OpenAI在GitHub发布四篇预印本，称解决了千禧年难题BSD猜想的秩部分，即椭圆曲线有理解的独立方向个数，总等于对应L函数在特定点的零点阶数；Anthropic让数千个Claude智能体分析基因组、蛋白…"
+    }
+  ],
   "stats": {
-    "tencentItems": 0
+    "tencentItems": 1
   }
 }
