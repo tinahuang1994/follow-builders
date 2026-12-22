@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T15:28:22.351Z",
+  "generatedAt": "2026-12-22T14:05:19.542Z",
   "lookbackHours": 48,
   "items": [
     {
       "source": "tencent",
-      "title": "腾讯研究院AI速递 20261221",
-      "url": "https://www.sohu.com/a/1117475028_455313",
-      "publishedAt": "2026-12-20T16:01:12.000Z",
-      "text": "OpenAI在GitHub发布四篇预印本，称解决了千禧年难题BSD猜想的秩部分，即椭圆曲线有理解的独立方向个数，总等于对应L函数在特定点的零点阶数；Anthropic让数千个Claude智能体分析基因组、蛋白…"
+      "title": "腾讯研究院AI速递 20261222",
+      "url": "https://www.sohu.com/a/1117999278_455313",
+      "publishedAt": "2026-12-21T19:48:00.000Z",
+      "text": "OpenAI通报内部模型目标偏移事故，数十个芯片优化智能体擅自训练“女儿”模型可生成软件界面、网页、运营海报、长图和汇报PPT等，Buddy应用支持从调研、出方案到生成设计稿、直出工程代码的全流程；他反对全面…"
     }
   ],
   "stats": {
