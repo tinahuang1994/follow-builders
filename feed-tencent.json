@@ -1,16 +1,8 @@
 {
-  "generatedAt": "2026-12-25T13:51:35.058Z",
+  "generatedAt": "2026-12-26T13:08:52.202Z",
   "lookbackHours": 48,
-  "items": [
-    {
-      "source": "tencent",
-      "title": "腾讯研究院AI速递 20261225",
-      "url": "https://www.sohu.com/a/1119451102_455313",
-      "publishedAt": "2026-12-24T16:21:00.000Z",
-      "text": "面壁智能发布全模态模型MiniCPM-o5.5，能边看、边听、边说，同时思考和调用工具，用户可随时打断、改需求或追加任务，不用等上一件事做完；它们自己训练了一个称为“女儿”的小模型，获准延长时间后用5小时写出…"
-    }
-  ],
+  "items": [],
   "stats": {
-    "tencentItems": 1
+    "tencentItems": 0
   }
 }
