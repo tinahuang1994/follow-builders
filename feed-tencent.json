@@ -1,8 +1,23 @@
 {
-  "generatedAt": "2026-12-27T13:22:05.018Z",
+  "generatedAt": "2026-12-28T16:43:51.377Z",
   "lookbackHours": 48,
-  "items": [],
+  "items": [
+    {
+      "source": "tencent",
+      "title": "腾讯研究院AI速递 20261229",
+      "url": "https://www.sohu.com/a/1121075971_455313",
+      "publishedAt": "2026-12-28T16:01:00.000Z",
+      "text": "团队还与CERN签署合作意向，计划用对撞机模拟数据训练专用模型，并承诺公开研究方法和数据集。DeepSeek研究员刘胜与在年终总结中称，今年下半年AI已能接手底层算子开发的核心工作，他正亲手训练AI掌握自己最…"
+    },
+    {
+      "source": "tencent",
+      "title": "腾讯研究院AI速递 20261228",
+      "url": "https://www.sohu.com/a/1120589114_455313",
+      "publishedAt": "2026-12-27T16:01:00.000Z",
+      "text": "他把这条路线称为“启发式学习”，设想未来由AI编写程序，造出不依赖神经网络的下一代AGI。他认为最关键的是让Claude能自己检查成果，比如自己点网页、跑模拟器；提示词只说目标和完成标准，最好给出可量化的指标…"
+    }
+  ],
   "stats": {
-    "tencentItems": 0
+    "tencentItems": 2
   }
 }
