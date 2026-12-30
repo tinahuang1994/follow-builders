@@ -1,8 +1,16 @@
 {
-  "generatedAt": "2026-12-29T15:03:30.247Z",
+  "generatedAt": "2026-12-30T14:22:51.621Z",
   "lookbackHours": 48,
-  "items": [],
+  "items": [
+    {
+      "source": "tencent",
+      "title": "腾讯研究院AI速递 20261230",
+      "url": "https://www.sohu.com/a/1121580967_455313",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "text": "OpenAI宣布CodexCloud支持iPhone和iPad应用实时预览，用户在手机上描述需求，就能直接试用并修改AI写好的应用，不用装Xcode，也不用Mac开机；腾讯混元认为机器人智能可直接建立在编程智…"
+    }
+  ],
   "stats": {
-    "tencentItems": 0
+    "tencentItems": 1
   }
 }
