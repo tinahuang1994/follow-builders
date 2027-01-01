@@ -1,16 +1,8 @@
 {
-  "generatedAt": "2026-12-31T14:35:26.133Z",
+  "generatedAt": "2027-01-01T14:59:43.108Z",
   "lookbackHours": 48,
-  "items": [
-    {
-      "source": "tencent",
-      "title": "腾讯研究院AI速递 20261231",
-      "url": "https://www.sohu.com/a/1122052906_455313",
-      "publishedAt": "2026-12-30T16:01:00.000Z",
-      "text": "小米发布机器人基座模型Xiaomi-Robotics-2，在没见过的环境里只凭一句话指令，就能完成开水龙头、拖地、取快递等200多项任务；Kimi坦言在高难度科研任务上与前沿模型仍有差距，将陆续接入更多数据库…"
-    }
-  ],
+  "items": [],
   "stats": {
-    "tencentItems": 1
+    "tencentItems": 0
   }
 }
